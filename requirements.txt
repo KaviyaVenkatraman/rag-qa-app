@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-core
+sentence-transformers
+faiss-cpu
+gradio
+pypdf
+python-dotenv
+huggingface-hub
